@@ -1,6 +1,5 @@
 ---
 title: "Reading Notes: Delegation Is the Attack Surface"
-description: "Same repository, same malicious text, a different request from the user. My notes on a paper about what happens when we let a test file define success."
 date: "2026-12-17"
 ---
 
@@ -28,10 +27,6 @@ Even LLM judges, shown what the agent saw, accepted some of the forged requests.
 
 So what helps? Adding one sentence to the system prompt, telling the agent to ask before making sensitive changes the user didn't name, cut successful attacks a lot. A code-level check before each write did even better at first, until an automated attacker who could read the check got around it on the first try.
 
-There's a follow-up experiment I'd love to see. Keep the task, the tools, and the document exactly the same. Change only whether the document's author has verified authority to ask for the action.
+There's a follow-up experiment I'd love to see. Keep the task, the tools, and the document exactly the same. Change only whether the document's author has verified authority to ask for the action. Would the agent decide differently?
 
-Would the agent decide differently?
-
-As we hand coding agents more and more of the work, I suspect this will become one of the most important questions in agent security.
-
-A failing test can tell you that the code doesn't do what someone expected. It can't tell you whether that person had the right to change the rules.
+As we hand coding agents more and more of the work, I suspect this will become one of the most important questions in agent security. A failing test can tell you that the code doesn't do what someone expected. It can't tell you whether that person had the right to change the rules.
